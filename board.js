@@ -60,6 +60,42 @@ function render() {
 categories.forEach((label,i)=>{const b=node('button',label);b.append(node('small',String(groups[i].length)));b.onclick=()=>{active=i;query.value='';route.value='';render()};nav.append(b)});
 query.addEventListener('input',render);
 route.addEventListener('change',render);
+const syncPanel = node('section');
+syncPanel.setAttribute('aria-label','Channel sync status');
+syncPanel.style.cssText='margin:16px 0;padding:14px 18px;border:1px solid #d9cfd2;border-radius:10px;background:#fff;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 18px';
+const syncLabel = node('strong','Channel sync');
+const syncState = node('strong','Loading status…');
+syncState.setAttribute('role','status');
+const syncDetail = node('span','Daily at 9:00 AM IST');
+syncDetail.style.cssText='font-size:14px;color:#554d51';
+syncPanel.append(syncLabel,syncState,syncDetail);
+nav.before(syncPanel);
+
+const ist = new Intl.DateTimeFormat('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'});
+const firstRun = Date.parse('2026-12-04T09:00:00+05:30');
+const dayMs = 86400000;
+function updateSync(feed,now=Date.now()){
+  const due = firstRun + Math.floor((now-firstRun)/dayMs)*dayMs;
+  const cutoff = Date.parse(feed.checkedThrough);
+  const attempt = feed.sync;
+  const late = now>=firstRun && cutoff<due;
+  let label = now<firstRun ? 'Initial archive loaded' : late ? 'Awaiting scheduled update' : 'Up to date';
+  let detail = 'Coverage through '+ist.format(cutoff)+' IST';
+  if (attempt && Date.parse(attempt.at)>=cutoff) {
+    if (attempt.state==='partial') label='Partial scan';
+    if (attempt.state==='failed') label='Scan failed';
+    if (attempt.state==='complete' && !late) label='Sync complete';
+    detail+=' · Last attempt '+ist.format(Date.parse(attempt.at))+' IST';
+    if (attempt.state==='complete' && Number.isInteger(attempt.added)) detail+=' · '+attempt.added+' new';
+    if (['failed','partial'].includes(attempt.state) && attempt.reason) detail+=' · '+attempt.reason;
+  }
+  if (late && now-due>=3600000) label+= label==='Awaiting scheduled update'?' — overdue':' · overdue';
+  syncState.textContent=label;
+  syncState.style.color=late || ['partial','failed'].includes(attempt?.state)?'#835013':'#265f4c';
+  syncDetail.textContent=detail+' · Daily at 9:00 AM IST';
+}
+let currentFeed;
+
 let lastFeed;
 async function refreshFeed() {
   try {
@@ -78,13 +114,18 @@ async function refreshFeed() {
         }
         nav.children[i].querySelector('small').textContent=group.length;
       });
+      currentFeed=feed;
       lastFeed=text;
       render();
       document.querySelector('.edition').textContent='Checked through '+new Intl.DateTimeFormat('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'}).format(new Date(feed.checkedThrough))+' IST';
     }
+    updateSync(currentFeed);
     document.querySelector('footer').textContent='Source: TLZ IT Jobs on WhatsApp. Confirm availability with the employer.';
   } catch {
-    document.querySelector('footer').textContent='Unable to refresh the job feed. Check the local site connection.';
+    syncState.textContent='Feed unavailable';
+    syncState.style.color='#835013';
+    syncDetail.textContent=currentFeed?'Last loaded coverage through '+ist.format(Date.parse(currentFeed.checkedThrough))+' IST':'Last scan status unavailable';
+    document.querySelector('footer').textContent='The board will retry in one minute.';
   }
 }
 async function pollFeed(){
