@@ -1,5 +1,9 @@
-const categories = ['Job listings','Walk-ins','Talent network'];
-const groups = [[],[],[]];
+const categories = ['My matches','Other jobs','Walk-ins','Talent network'];
+const groups = categories.map(()=>[]);
+function shortlisted(entry) {
+  const score = entry.match?.score;
+  return entry.match?.eligible !== false && Number.isFinite(score) && score >= 80 && score <= 100;
+}
 const details = new Map();
 const query = document.querySelector('#query');
 const route = document.querySelector('#route');
@@ -34,13 +38,15 @@ function card(row) {
   panel.append(org,node('h3',title),node('div',place+' · '+experience,'meta'),node('p',note,'note'));
   const actions=node('div',null,'actions');
   const info = details.get(row);
-  panel.append(node('strong',info.match.score+'% profile match'),node('p',info.match.reason,'note'));
+  if (Number.isFinite(info.match?.score)) panel.append(node('strong',info.match.score+'% profile match'));
+  if (info.match?.reason) panel.append(node('p',info.match.reason,'note'));
+  else if (active===1) panel.append(node('p','Archived listing · No recorded match score','quiet'));
   const today = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-  if (active===1 && info.endsOn && info.endsOn < today) actions.append(node('span','Walk-in concluded','quiet'));
+  if (active===2 && info.endsOn && info.endsOn < today) actions.append(node('span','Walk-in concluded','quiet'));
   else if (!url) actions.append(node('span','Application link unavailable','quiet'));
   else if (!source) actions.append(link('Apply by email','mailto:'+url,'apply'));
   else {
-    const label = source==='Employer'?'Apply on company site':source==='Employer directory'?'View company openings':active===2?'View talent network':'Apply via '+source;
+    const label = source==='Employer'?'Apply on company site':source==='Employer directory'?'View company openings':active===3?'View talent network':'Apply via '+source;
     actions.append(link(label,url,'apply'));
     if(other) actions.append(link('Apply via Abekus',other,'secondary'));
   }
@@ -50,12 +56,12 @@ function card(row) {
 }
 function render() {
   const term=query.value.trim().toLowerCase();
-  const rows=groups[active].filter(r=>r.slice(0,5).join(' ').toLowerCase().includes(term) && (active!==0 || !route.value || routeFor(r)===route.value));
+  const rows=groups[active].filter(r=>r.slice(0,5).join(' ').toLowerCase().includes(term) && (active>1 || !route.value || routeFor(r)===route.value));
   cards.replaceChildren(...rows.map(card));
-  if(!rows.length) cards.append(node('p',groups[active].length ? 'No matches for these search filters.' : 'No listings in this category meet the 80% profile match threshold.','empty'));
-  document.querySelector('#heading').textContent=['Jobs matching 80% or more','Matching walk-ins','Matching talent networks'][active];
+  if(!rows.length) cards.append(node('p',groups[active].length ? 'No matches for these search filters.' : active===1 ? 'No other Angular jobs.' : 'No listings in this category meet the 80% profile match threshold.','empty'));
+  document.querySelector('#heading').textContent=['Jobs matching 80% or more','Other Angular jobs','Matching walk-ins','Matching talent networks'][active];
   document.querySelector('#total').textContent=rows.length+' of '+groups[active].length;
-  route.parentElement.hidden=active!==0;
+  route.parentElement.hidden=active>1;
   [...nav.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===active)));
 }
 categories.forEach((label,i)=>{const b=node('button',label);b.append(node('small',String(groups[i].length)));b.onclick=()=>{active=i;query.value='';route.value='';render()};nav.append(b)});
@@ -105,11 +111,11 @@ async function refreshFeed() {
     const text = await response.text();
     if (text !== lastFeed) {
       const feed = JSON.parse(text);
-      const types = ['job','walk-in','network'];
+      const types = ['job','job','walk-in','network'];
       details.clear();
       groups.forEach((group,i)=>{
         group.length=0;
-        for(const entry of feed.entries.filter(e=>e.category===types[i] && Number.isFinite(e.match?.score) && e.match.score>=80 && e.match.score<=100)) {
+        for(const entry of feed.entries.filter(e=>e.category===types[i] && (i===1 ? !shortlisted(e) : shortlisted(e)))) {
           group.push(entry.row);
           details.set(entry.row,entry);
         }
