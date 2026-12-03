@@ -50,6 +50,7 @@ function card(row) {
     actions.append(link(label,url,'apply'));
     if(other) actions.append(link('Apply via Abekus',other,'secondary'));
   }
+  if(info.sourceUrl && info.sourceUrl!==url) actions.append(link(info.source+' listing',info.sourceUrl,'secondary'));
   if(info.postUrl) actions.append(link('Channel post',info.postUrl,'secondary'));
   panel.append(actions);
   return panel;
@@ -76,6 +77,9 @@ syncState.setAttribute('role','status');
 const syncDetail = node('span','Daily at 9:00 AM IST');
 syncDetail.style.cssText='font-size:14px;color:#554d51';
 syncPanel.append(syncLabel,syncState,syncDetail);
+const portalDetail=node('span',null,'quiet');
+portalDetail.style.flexBasis='100%';
+syncPanel.append(portalDetail);
 nav.before(syncPanel);
 
 const ist = new Intl.DateTimeFormat('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'});
@@ -127,7 +131,8 @@ async function refreshFeed() {
       document.querySelector('.edition').textContent='Checked through '+new Intl.DateTimeFormat('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'}).format(new Date(feed.checkedThrough))+' IST';
     }
     updateSync(currentFeed);
-    document.querySelector('footer').textContent='Source: TLZ IT Jobs on WhatsApp. Confirm availability with the employer.';
+    portalDetail.textContent=Object.entries(currentFeed.portalSync || {}).map(([name,v])=>name+' · '+v.status+' · '+v.added+' added · '+ist.format(new Date(v.checkedAt))+' IST').join('  |  ');
+    document.querySelector('footer').textContent='Sources: TLZ IT Jobs, Indeed India and Naukri. Confirm availability with the employer.';
   } catch {
     syncState.textContent='Feed unavailable';
     syncState.style.color='#835013';
