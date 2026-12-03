@@ -3,6 +3,82 @@
   "entries": [
     {
       "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=d870a73cb63b838c",
+      "row": [
+        "HCLTech",
+        "Senior Front End Developer · Angular",
+        "Hyderabad",
+        "Senior · years unspecified",
+        "Angular UI development, JavaScript, HTML/CSS, performance testing and mentoring.",
+        "https://careers.hcltech.com/job/Senior-Front-End-Developer-Angular,-JavaScript,-HTMLCSS/139605-en_US/",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": true,
+        "reason": "Senior frontend scope, Angular, JavaScript, UI testing and mentoring align. The employer gives no numeric experience range."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-angular-developer-cgi-hyderabad-6-to-10-years-301126036060",
+      "row": [
+        "CGI",
+        "Angular Developer",
+        "Hyderabad · Hybrid",
+        "6–10 years",
+        "₹15–27.5 LPA. TypeScript and Angular with REST integration. Next.js and React are mandatory.",
+        "https://www.naukri.com/job-listings-angular-developer-cgi-hyderabad-6-to-10-years-301126036060",
+        "Naukri"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Experience range and Angular skills align. Required hands-on Next.js and React experience is unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=f47dbcf0663401cf",
+      "row": [
+        "Novaya",
+        "Senior Angular Frontend Developer",
+        "Hyderabad",
+        "7–9 years",
+        "₹10–20 LPA. Angular, RxJS, UI testing and REST. Also requests React workflows and .NET familiarity.",
+        "https://in.indeed.com/viewjob?jk=f47dbcf0663401cf",
+        "Indeed"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Strong Angular alignment. Seven years of hands-on Angular and the additional React requirements are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=7eacba6cf5c35428",
+      "row": [
+        "Anblicks",
+        "Senior Front End Angular Developer",
+        "Hyderabad / Ahmedabad",
+        "More than 7 years",
+        "Angular and TypeScript with Express APIs, MongoDB and production mobile development.",
+        "https://in.indeed.com/viewjob?jk=7eacba6cf5c35428",
+        "Indeed"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Extensive Node.js backend experience and a production Ionic/Cordova application are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
       "row": [
         "IBM",
         "Application Developer · Cloud FullStack",
@@ -330,5 +406,17 @@
         "Mercor"
       ]
     }
-  ]
+  ],
+  "portalSync": {
+    "Indeed India": {
+      "status": "partial",
+      "added": 3,
+      "checkedAt": "2026-12-03T13:55:03.387Z"
+    },
+    "Naukri": {
+      "status": "partial",
+      "added": 1,
+      "checkedAt": "2026-12-03T13:55:03.387Z"
+    }
+  }
 }
