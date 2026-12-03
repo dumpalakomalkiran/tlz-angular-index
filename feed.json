@@ -35,7 +35,11 @@
         "TypeScript, dashboards, UI development and API integration.",
         "https://optimhire.com/developers/jv/309799?ref_code=mukesh-agrawal",
         "OptimHire"
-      ]
+      ],
+      "match": {
+        "score": 80,
+        "reason": "Angular is accepted for a frontend role covering TypeScript, UI development and API integration. The 5–8 year band fits. The depth of Node.js experience expected is unconfirmed."
+      }
     },
     {
       "category": "job",
