@@ -34,6 +34,7 @@ function card(row) {
   panel.append(org,node('h3',title),node('div',place+' · '+experience,'meta'),node('p',note,'note'));
   const actions=node('div',null,'actions');
   const info = details.get(row);
+  panel.append(node('strong',info.match.score+'% profile match'),node('p',info.match.reason,'note'));
   const today = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   if (active===1 && info.endsOn && info.endsOn < today) actions.append(node('span','Walk-in concluded','quiet'));
   else if (!url) actions.append(node('span','Application link unavailable','quiet'));
@@ -51,8 +52,8 @@ function render() {
   const term=query.value.trim().toLowerCase();
   const rows=groups[active].filter(r=>r.slice(0,5).join(' ').toLowerCase().includes(term) && (active!==0 || !route.value || routeFor(r)===route.value));
   cards.replaceChildren(...rows.map(card));
-  if(!rows.length) cards.append(node('p','No matches. Try another search or application route.','empty'));
-  document.querySelector('#heading').textContent=['Job listings','Walk-ins','Talent network'][active];
+  if(!rows.length) cards.append(node('p',groups[active].length ? 'No matches for these search filters.' : 'No listings in this category meet the 80% profile match threshold.','empty'));
+  document.querySelector('#heading').textContent=['Jobs matching 80% or more','Matching walk-ins','Matching talent networks'][active];
   document.querySelector('#total').textContent=rows.length+' of '+groups[active].length;
   route.parentElement.hidden=active!==0;
   [...nav.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===active)));
@@ -108,7 +109,7 @@ async function refreshFeed() {
       details.clear();
       groups.forEach((group,i)=>{
         group.length=0;
-        for(const entry of feed.entries.filter(e=>e.category===types[i])) {
+        for(const entry of feed.entries.filter(e=>e.category===types[i] && Number.isFinite(e.match?.score) && e.match.score>=80 && e.match.score<=100)) {
           group.push(entry.row);
           details.set(entry.row,entry);
         }
