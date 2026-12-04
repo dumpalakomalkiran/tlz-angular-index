@@ -4,6 +4,310 @@
     {
       "category": "job",
       "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=e87b2dc8e76bb3b5",
+      "row": [
+        "DXC Technology",
+        "Sr Analyst I Software Engineering (Java + UI)",
+        "Indaraj ki Dhani, Haryana (Indeed location)",
+        "Senior Angular role · years unspecified",
+        "Lead UI design and code reviews for enterprise Angular 18+ applications.",
+        "https://in.indeed.com/viewjob?jk=e87b2dc8e76bb3b5",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": true,
+        "reason": "The JD assigns senior Angular frontend ownership, mentoring, TypeScript, RxJS, NgRx, REST and Jasmine/Karma. Specific accessibility and performance tooling depth is unverified."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=95a0273926894ca7",
+      "row": [
+        "Data Dynamics",
+        "Senior UI Developer",
+        "Pune · hybrid",
+        "5–8+ years in frontend/UI",
+        "Lead frontend architecture, mentor developers and build accessible interfaces. Employer invites a portfolio and a brief note at dd_hr@datadynamicsinc.com.",
+        "https://www.datadynamicsinc.com/careers/",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": true,
+        "reason": "Angular is accepted, the band includes seven years, and NgRx, REST, JavaScript and mentoring align. Specific build-tool and cross-browser optimization depth is unverified."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-angular-developer-frontend-developer-markplace-e-services-bengaluru-7-to-12-years-011226013424",
+      "row": [
+        "Markplace E-services",
+        "Angular Developer / Frontend Developer",
+        "Remote in India · Bengaluru hiring office",
+        "7–12 years listed, 5–15 in preferred profile",
+        "Build Angular components, integrate authenticated APIs and own frontend delivery. Six openings advertised at ₹1.5–3 lakh per year.",
+        "https://www.naukri.com/job-listings-angular-developer-frontend-developer-markplace-e-services-bengaluru-7-to-12-years-011226013424",
+        "Naukri"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": true,
+        "reason": "Angular UI ownership, experience range, RxJS, TypeScript and REST align. Depth with Angular Material and authentication implementation is unverified."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=aa765f0e74ba79b9",
+      "row": [
+        "Infosys",
+        "Java Full Stack Developer (Angular & AWS)",
+        "Telangana",
+        "10 years in Java",
+        "Develop Spring Boot microservices and deploy them on AWS. Angular supports frontend integration.",
+        "https://in.indeed.com/viewjob?jk=aa765f0e74ba79b9",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular is accepted and TypeScript, JavaScript and REST align. Ten years in Java, backend ownership and advanced AWS are outside the documented fit."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=22f6336034b6907d",
+      "row": [
+        "Infosys",
+        "Senior Angular Web Developer",
+        "Telangana",
+        "10 years overall, including 7 in frontend",
+        "Own Angular features and implement REST services in Java Spring Boot.",
+        "https://in.indeed.com/viewjob?jk=22f6336034b6907d",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular UI, TypeScript, RxJS and NgRx align. The overall experience minimum exceeds seven and Spring Boot ownership is required."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=b972ae7698b25918",
+      "row": [
+        "Qatar Airways",
+        "Senior Software Engineer Frontend (Next.js / Angular)",
+        "Ahmedabad",
+        "Senior · 3+ years with React and TypeScript",
+        "Build multilingual web interfaces with Angular, React and Next.js.",
+        "https://in.indeed.com/viewjob?jk=b972ae7698b25918",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Senior Angular frontend work, TypeScript and REST align. React tenure and mandatory Next.js expertise are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=5b62b55dcf0dd16a",
+      "row": [
+        "Provenir",
+        "Full Stack Engineer (Angular Focused)",
+        "Remote in India · Bengaluru",
+        "7+ years development, including 3+ full stack",
+        "Build Angular interfaces for a decision platform with event-driven services.",
+        "https://jobs.ashbyhq.com/ProvenirInc/7704b944-201b-4f12-95b8-6171851927c4",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular is primary, the overall band fits, and TypeScript and REST align. Three years of full-stack engineering and event-driven architecture expertise are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=fb565989e5e147a4",
+      "row": [
+        "Ariantech Solutions",
+        "Technical Lead (Node.js, Angular & React)",
+        "Mumbai",
+        "4+ years software development, 4 years full stack required",
+        "Lead frontend and backend delivery with Angular, React and Node.js.",
+        "https://in.indeed.com/viewjob?jk=fb565989e5e147a4",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular frontend leadership, experience level, TypeScript and REST align. React, production backend ownership and full-stack tenure are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=3269a676464c166c",
+      "row": [
+        "Devex Hub",
+        "Senior Full-Stack Developer (Angular + Node.js)",
+        "Mohali · onsite",
+        "4–6 years",
+        "Maintain commerce applications and operate live servers.",
+        "https://in.indeed.com/viewjob?jk=3269a676464c166c",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular is required and TypeScript and mentoring align. The band ends at six, frontend primacy is unclear, and Node/MongoDB tenure and production infrastructure ownership are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=606f7297bd9213b8",
+      "row": [
+        "Bluebenz Digitizations",
+        "Angular Developer Intern / Fresher",
+        "Kolhapur",
+        "Intern / fresher",
+        "Build Angular interfaces and integrate APIs in an entry-level role.",
+        "https://in.indeed.com/viewjob?jk=606f7297bd9213b8",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular frontend, JavaScript, TypeScript and REST align. The internship targets freshers."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=b2a8be0ae02daf0a",
+      "row": [
+        "Cloud Sara Technology",
+        "Angular Developer",
+        "Taramani, Chennai",
+        "1–5 years",
+        "Six-month-plus contract building Angular UI with SQL and REST. Immediate joining required.",
+        "https://in.indeed.com/viewjob?jk=b2a8be0ae02daf0a",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular frontend, TypeScript, RxJS and REST align. The listed experience band ends at five."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=b3397a23b992fc73",
+      "row": [
+        "UPS",
+        "Senior Applications Developer .NET, Angular",
+        "Chennai",
+        "7–12 years",
+        "Design and support operationally critical full-stack applications.",
+        "https://in.indeed.com/viewjob?jk=b3397a23b992fc73",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular and the experience band fit. Frontend primacy is unclear and .NET full-stack architecture is a core requirement."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=8a18fa4e5180983c",
+      "row": [
+        "Deloitte",
+        "Consultant – Angular, Platform Development & Integration",
+        "Pune",
+        "5+ years",
+        "Develop Angular modules, integrate REST services and write Cypress tests. Requisition 118577.",
+        "https://southasiacareers.deloitte.com/job/Pune-Consultant-Angular-Pune-Engineering-Platform-Development-%26-Integration/62041944/",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular frontend, seniority, JavaScript, RxJS and REST align. The full JD requires hands-on Cypress testing and lists React proficiency, both unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=b6ab2ba83559b904",
+      "row": [
+        "HCLTech",
+        "Senior Technical Specialist – Front-End Development, Angular and React.js",
+        "Chennai",
+        "Senior specialist · years unspecified",
+        "Architect React applications and provide framework-specific technical leadership.",
+        "https://in.indeed.com/viewjob?jk=b6ab2ba83559b904",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular is named, senior frontend scope fits, and JavaScript and mentoring align. React subject-matter expertise is central and unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=31e0e2f8c7393839",
+      "row": [
+        "HCLTech",
+        "Senior Developer – UI",
+        "Madurai",
+        "Senior · years unspecified",
+        "Build reusable UI components, integrate services and implement accessibility standards.",
+        "https://in.indeed.com/viewjob?jk=31e0e2f8c7393839",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "The responsibilities accept Angular or React, and senior UI, TypeScript and REST align. The separate must-have list specifies AngularJS and React, leaving eligibility unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=c585dc75a75d3192",
+      "row": [
+        "Vitracx Solutions",
+        "Front End Developer Intern",
+        "Vadodara",
+        "Internship",
+        "Assist with frontend development and REST integration under senior guidance.",
+        "https://in.indeed.com/viewjob?jk=c585dc75a75d3192",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular is an accepted frontend framework and JavaScript and REST align. The internship is below senior level."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
       "sourceUrl": "https://in.indeed.com/viewjob?jk=9386ce556e5fc1be",
       "row": [
         "Nuacem AI",
@@ -619,18 +923,18 @@
   "portalSync": {
     "Indeed India": {
       "status": "partial",
-      "added": 4,
-      "checkedAt": "2026-12-04T09:34:00.167+05:30"
+      "added": 15,
+      "checkedAt": "2026-12-04T09:52:07.377+05:30"
     },
     "Naukri": {
       "status": "partial",
-      "added": 7,
-      "checkedAt": "2026-12-04T09:34:00.167+05:30"
+      "added": 1,
+      "checkedAt": "2026-12-04T09:52:07.377+05:30"
     }
   },
   "sync": {
     "state": "failed",
-    "at": "2026-12-04T09:34:00.167+05:30",
+    "at": "2026-12-04T09:52:07.377+05:30",
     "added": 0,
     "reason": "WhatsApp sign-in required"
   }
