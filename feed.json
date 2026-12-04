@@ -4,6 +4,215 @@
     {
       "category": "job",
       "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=9386ce556e5fc1be",
+      "row": [
+        "Nuacem AI",
+        "Frontend Developer",
+        "Hyderabad",
+        "3–7 years",
+        "Build the interface for a conversational AI platform and integrate backend services.",
+        "https://nuacem.com/jobs/frontend-developer/",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": true,
+        "reason": "Angular is an accepted framework for this frontend role. The band includes seven years, and TypeScript, JavaScript, RxJS, NgRx and REST align. Cross-browser optimization depth is unverified."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=8754c7d351689889",
+      "row": [
+        "Nuacem AI",
+        "Angular Developer",
+        "Hyderabad",
+        "3–8 years",
+        "Lead frontend implementation for the conversational AI platform across multiple frameworks.",
+        "https://nuacem.com/jobs/angular-developer/",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular, frontend leadership, experience band, JavaScript, RxJS and NgRx align. The JD also requires strong ReactJS and AngularJS expertise, which is unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=ec8953c16d6c5620",
+      "row": [
+        "European Technology Chamber",
+        "Senior Angular Developer",
+        "Remote within India",
+        "8+ years in Angular-focused frontend development",
+        "Build reusable UI components for recruiting and CRM software.",
+        "https://in.indeed.com/viewjob?jk=ec8953c16d6c5620",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular frontend scope, TypeScript, RxJS, NgRx and REST align. The explicit eight-year frontend minimum exceeds the seven-year benchmark."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=3e38ea7cc2347f87",
+      "row": [
+        "Infihive Consulting Services",
+        "Senior AWS Developer",
+        "Hyderabad · client site",
+        "7+ years overall, including 5+ with AWS",
+        "Build Angular UI modules and own AWS Lambda and AppSync services.",
+        "https://in.indeed.com/viewjob?jk=3e38ea7cc2347f87",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular UI delivery, total experience, TypeScript and REST align. Five years of AWS and ownership of serverless backend services are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-angular-developer-iquantela-technologies-hyderabad-gurugram-2-to-4-years-031226023656",
+      "row": [
+        "Iquantela Technologies",
+        "Angular Developer",
+        "Hyderabad or Gurugram",
+        "2–4 years on Naukri",
+        "Develop government portals and dashboards using Angular.",
+        "https://quantela-team.freshteam.com/jobs/InyvayBFF6Fm/angular-developer",
+        "Employer"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular frontend, RxJS, TypeScript and REST align. The advertised band ends at four years."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-capgemini-hiring-for-java-angular-full-stack-developer-pan-india-capgemini-hyderabad-chennai-bengaluru-5-to-10-years-011226032296",
+      "row": [
+        "Capgemini",
+        "Java Angular Full Stack Developer",
+        "Hyderabad, Chennai or Bengaluru · hybrid",
+        "5–10 years",
+        "Develop across the UI, middleware and database using Java 17 and Spring Boot 3.",
+        "https://www.naukri.com/job-listings-capgemini-hiring-for-java-angular-full-stack-developer-pan-india-capgemini-hyderabad-chennai-bengaluru-5-to-10-years-011226032296",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular, experience, TypeScript and JavaScript align. The JD requires Java/Spring ownership and Oracle PL/SQL. Frontend primacy is unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-java-developer-angular-capgemini-hyderabad-pune-chennai-6-to-11-years-021226053970",
+      "row": [
+        "Capgemini",
+        "Java Developer + Angular",
+        "Hyderabad, Pune or Chennai",
+        "6–11 years",
+        "Build Angular and Java applications with REST services. The listing covers 20 openings.",
+        "https://www.naukri.com/job-listings-java-developer-angular-capgemini-hyderabad-pune-chennai-6-to-11-years-021226053970",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular, experience, REST, TypeScript and PostgreSQL align. Java, Spring MVC and microservices are core requirements. Frontend primacy is unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-java-angular-fullstack-developer-technogen-hyderabad-11-to-20-years-011226017671",
+      "row": [
+        "Technogen",
+        "Java Angular Fullstack Developer",
+        "Hyderabad",
+        "11–20 years listed, 10 years in JD",
+        "Build Java/Spring microservices with Angular, REST and relational data.",
+        "https://www.naukri.com/job-listings-java-angular-fullstack-developer-technogen-hyderabad-11-to-20-years-011226017671",
+        "Naukri"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular, REST and relational SQL align. Both experience figures exceed seven years, and Spring Boot ownership is unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-senior-software-developer-java-fs-angular-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926021902",
+      "row": [
+        "EPAM Systems",
+        "Senior Software Developer – Java FS Angular",
+        "Hyderabad, Chennai or Bengaluru",
+        "5–8 years listed, 5–9 in JD",
+        "Maintain a product lifecycle platform with Java, Angular and PostgreSQL.",
+        "https://www.naukri.com/job-listings-senior-software-developer-java-fs-angular-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926021902",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular is named, the range fits, and PostgreSQL and REST align. Java full-stack experience and Spring microservices are required."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-java-full-stack-developer-with-angular-react-js-hexaware-technologies-hyderabad-pune-bengaluru-6-to-11-years-270426024249",
+      "row": [
+        "Hexaware Technologies",
+        "Java Full Stack Developer with Angular or React",
+        "Hyderabad, Pune or Bengaluru · hybrid",
+        "6–11 years listed, 6–12 in JD",
+        "Lead an agile team delivering frontend, middleware and database changes.",
+        "https://www.naukri.com/job-listings-java-full-stack-developer-with-angular-react-js-hexaware-technologies-hyderabad-pune-bengaluru-6-to-11-years-270426024249",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular is accepted, the band fits, and leadership and REST align. Java, Spring, JPA and Hibernate are core requirements."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-senior-software-engineer-net-and-angular-optum-global-solutions-india-private-limited-bengaluru-2-to-7-years-031226936282",
+      "row": [
+        "Optum",
+        "Senior Software Engineer – .NET and Angular",
+        "Bengaluru",
+        "2–7 years listed, 5+ years SDLC",
+        "Maintain Angular and .NET applications and support Azure migrations. Requisition 2374158.",
+        "https://careers.unitedhealthgroup.com/en/job/bengaluru/senior-software-engineer-net-and-angular/34088/98680524912",
+        "Employer"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular and the experience band align. The role requires four years of .NET development plus Azure DevOps experience. Frontend primacy and the remaining skills are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
       "sourceUrl": "https://in.indeed.com/viewjob?jk=d870a73cb63b838c",
       "row": [
         "HCLTech",
@@ -410,13 +619,19 @@
   "portalSync": {
     "Indeed India": {
       "status": "partial",
-      "added": 3,
-      "checkedAt": "2026-12-03T13:55:03.387Z"
+      "added": 4,
+      "checkedAt": "2026-12-04T09:34:00.167+05:30"
     },
     "Naukri": {
       "status": "partial",
-      "added": 1,
-      "checkedAt": "2026-12-03T13:55:03.387Z"
+      "added": 7,
+      "checkedAt": "2026-12-04T09:34:00.167+05:30"
     }
+  },
+  "sync": {
+    "state": "failed",
+    "at": "2026-12-04T09:34:00.167+05:30",
+    "added": 0,
+    "reason": "WhatsApp sign-in required"
   }
 }
