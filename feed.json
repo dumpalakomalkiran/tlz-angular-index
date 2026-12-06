@@ -4,6 +4,291 @@
     {
       "category": "job",
       "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-mobile-application-developer-ionic-java-kotlin-angular-pwc-acceleration-center-india-hyderabad-bengaluru-5-to-10-years-300926008197",
+      "row": [
+        "PwC Acceleration Center India",
+        "Mobile Application Developer – Ionic, Java/Kotlin and Angular",
+        "Hyderabad or Bengaluru · onsite",
+        "5–10 years",
+        "Build mobile interfaces and Spring microservices. Five office days with a 2–11 pm shift.",
+        "https://www.naukri.com/job-listings-mobile-application-developer-ionic-java-kotlin-angular-pwc-acceleration-center-india-hyderabad-bengaluru-5-to-10-years-300926008197",
+        "Naukri"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular UI, the experience band, PostgreSQL and REST align. Java/Kotlin, Spring Boot and mobile-stack ownership are core requirements with insufficient evidence."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-java-angular-developer-3-5-yrs-pan-india-infosys-hyderabad-chennai-bengaluru-3-to-5-years-030726032195",
+      "row": [
+        "Infosys",
+        "Java Angular Fullstack Developer – consulting",
+        "Hyderabad, Chennai or Bengaluru · hybrid",
+        "3–5 years in JD",
+        "Consulting campaign covering design, estimation and proofs of concept. Another posting for the same 200 openings shows 2–3 years in its header.",
+        "https://www.naukri.com/job-listings-java-angular-developer-3-5-yrs-pan-india-infosys-hyderabad-chennai-bengaluru-3-to-5-years-030726032195",
+        "Naukri"
+      ],
+      "match": {
+        "score": 20,
+        "eligible": false,
+        "reason": "Angular is required. Both bands exclude seven years, Java is mandatory, and primary frontend responsibilities are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-is-java-fullstack-developer-react-angular-srivango-hyderabad-pune-bengaluru-6-to-9-years-160726012325",
+      "row": [
+        "Undisclosed client via Srivango",
+        "Java Fullstack Developer – React or Angular",
+        "Hyderabad, Pune, Bengaluru or Chennai",
+        "6–9 years",
+        "Java full-stack opening advertising ₹15–19 lakh per year and a notice period of up to 45 days.",
+        "https://www.naukri.com/job-listings-is-java-fullstack-developer-react-angular-srivango-hyderabad-pune-bengaluru-6-to-9-years-160726012325",
+        "Naukri"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular is accepted and the band fits. Java/Spring specialization, frontend primacy and two supporting skill matches are unverified."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-java-angular-developer-infosys-hyderabad-pune-bengaluru-2-to-7-years-230726034490",
+      "row": [
+        "Infosys",
+        "Java Angular Developer – delivery team",
+        "Hyderabad, Pune or Bengaluru · hybrid",
+        "2–7 years",
+        "Review designs, assess delivery risks and guide engineering teams using Spring Boot and Angular.",
+        "https://www.naukri.com/job-listings-java-angular-developer-infosys-hyderabad-pune-bengaluru-2-to-7-years-230726034490",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular, experience, technical leadership and code reviews align. The description requires Spring Boot and does not establish primary UI responsibility."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-java-angular-developer-bangalore-infosys-hyderabad-chennai-bengaluru-3-to-8-years-261025003519",
+      "row": [
+        "Infosys",
+        "Java Angular Developer – Whitefield",
+        "Whitefield, Bengaluru in JD · hybrid",
+        "3–8 years listed, 3–10 in JD",
+        "Build Angular 18+ interfaces and Spring microservices. This Whitefield posting lists a different experience range from the earlier Bengaluru campaign.",
+        "https://www.naukri.com/job-listings-java-angular-developer-bangalore-infosys-hyderabad-chennai-bengaluru-3-to-8-years-261025003519",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular, experience, REST and TypeScript align. Core backend Java and Spring ownership are unconfirmed and the division of UI responsibilities is unspecified."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-java-full-stack-developer-java-angular-capgemini-hyderabad-pune-bengaluru-5-to-8-years-041226013908",
+      "row": [
+        "Capgemini",
+        "Java Full Stack Developer – Java and Angular",
+        "Hyderabad, Pune, Bengaluru or Chennai · hybrid",
+        "6–8 years in JD, 5–8 in header",
+        "Two openings with virtual interviews.",
+        "https://www.naukri.com/job-listings-java-full-stack-developer-java-angular-capgemini-hyderabad-pune-bengaluru-5-to-8-years-041226013908",
+        "Naukri"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular and the experience range fit. Java is essential. The description gives insufficient evidence of frontend primacy or additional matched technical requirements."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=471e60313bfc03ac",
+      "row": [
+        "Elico Health Care Services",
+        "Senior MEAN Stack Developer",
+        "Hyderabad · onsite",
+        "Senior · years unspecified",
+        "Build Angular interfaces and own Express APIs, MongoDB and deployment.",
+        "https://in.indeed.com/viewjob?jk=471e60313bfc03ac",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "The senior remit includes Angular UI, JavaScript, TypeScript and REST. Professional ownership of the Node.js backend, MongoDB and cloud deployments is unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=9280e64b5245406b",
+      "row": [
+        "TES DB Academy",
+        "Java Full Stack Developer (Angular)",
+        "Hyderabad · onsite",
+        "9–12 years relevant experience",
+        "Build Angular interfaces and Java/Spring microservices.",
+        "https://in.indeed.com/viewjob?jk=9280e64b5245406b",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular frontend, REST, TypeScript and JavaScript align. The listing explicitly excludes applicants below nine relevant years and requires Java/Spring ownership."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=5e8d95b8a6a8ad91",
+      "row": [
+        "DianApps Technologies",
+        "Trainee Software Engineer",
+        "Jaipur · remote listed",
+        "Fresher / 0–1 year",
+        "Full-stack training role with a two-year service agreement.",
+        "https://in.indeed.com/viewjob?jk=5e8d95b8a6a8ad91",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular is accepted for UI work and JavaScript and REST align. The posting explicitly targets freshers."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=d69ab6364f55b4e7",
+      "row": [
+        "Axis Max Life Insurance",
+        "Graduate Engineer Trainee",
+        "Remote · India listing",
+        "Graduate trainee",
+        "Entry-level enterprise engineering role with exposure to frontend frameworks, integration and cloud operations.",
+        "https://in.indeed.com/viewjob?jk=d69ab6364f55b4e7",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 20,
+        "eligible": false,
+        "reason": "Angular is an accepted framework. The trainee level is below the target, and the description does not establish frontend primacy or two specific supporting skill matches."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=00ab77a1c39371ab",
+      "row": [
+        "EY",
+        "Dotnet Fullstack Developer – Senior Associate",
+        "Kochi",
+        "9+ years in application design/development",
+        "Develop Microsoft-stack applications using Angular among the client web technologies.",
+        "https://careers.ey.com/ey/job/Kochi-Dotnet-Fullstack-Developer-Senior-Associate-KL-682303/1463364933/",
+        "Employer"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular, JavaScript and REST align. The experience minimum exceeds seven, .NET is central, and primary UI responsibility is unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=8ab8a5949329080b",
+      "row": [
+        "EY",
+        "Dotnet Fullstack Developer – Assistant Director",
+        "Kochi",
+        "10+ years in application design/development",
+        "Develop Microsoft-stack applications using Angular among the client web technologies.",
+        "https://careers.ey.com/ey/job/Kochi-Dotnet-Fullstack-Developer-Assistant-Director-KL-682303/1463364433/",
+        "Employer"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular, JavaScript and REST align. The experience minimum exceeds seven, .NET is central, and primary UI responsibility is unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=5048535b468f1c28",
+      "row": [
+        "NICE",
+        "Specialist Software Architect (.NET, Azure)",
+        "Pune · hybrid per employer",
+        "12–16 years, including 4+ in SaaS architecture",
+        "Architect cloud software for evidence management and emergency contact centers. Employer specifies two office days weekly.",
+        "https://job-boards.greenhouse.io/nice/jobs/5056730101",
+        "Employer"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular is accepted, with TypeScript and REST matches. The role requires greater experience and deep .NET, Azure and SaaS architecture specialization."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=5faf852793e2fb06",
+      "row": [
+        "Richmond Innovations",
+        "Senior Software Engineer (.NET)",
+        "Remote in Hyderabad",
+        "4+ years hands-on .NET",
+        "Develop .NET applications with SQL databases. Angular or React is an additional frontend skill.",
+        "https://in.indeed.com/viewjob?jk=5faf852793e2fb06",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular is accepted and the senior level is compatible. The JD centers on .NET development and does not establish primary frontend ownership or two additional supporting matches."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=b0a914eceb3a351f",
+      "row": [
+        "EY",
+        "Risk Analytics – FullStack – Senior",
+        "Noida",
+        "Typically 4+ years",
+        "Build risk applications with Angular or React and production C# services.",
+        "https://careers.ey.com/ey/job/Noida-Risk-Analytics-FullStack-Senior-UP-201301/1462421333",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular UI, seniority, TypeScript and REST align. Production C#/.NET ownership is mandatory and unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
       "sourceUrl": "https://www.naukri.com/job-listings-lead-angular-developer-innefu-labs-new-delhi-2-to-7-years-031226500316",
       "row": [
         "Innefu Labs",
@@ -1284,18 +1569,18 @@
   "portalSync": {
     "Indeed India": {
       "status": "partial",
-      "added": 5,
-      "checkedAt": "2026-12-05T09:02:53.987+05:30"
+      "added": 9,
+      "checkedAt": "2026-12-06T09:03:40.820+05:30"
     },
     "Naukri": {
       "status": "partial",
-      "added": 14,
-      "checkedAt": "2026-12-05T09:02:53.987+05:30"
+      "added": 6,
+      "checkedAt": "2026-12-06T09:03:40.820+05:30"
     }
   },
   "sync": {
     "state": "failed",
-    "at": "2026-12-05T09:02:53.987+05:30",
+    "at": "2026-12-06T09:03:40.820+05:30",
     "added": 0,
     "reason": "WhatsApp sign-in required"
   }
