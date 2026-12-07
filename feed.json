@@ -3,6 +3,63 @@
   "entries": [
     {
       "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=c3d59d9d29dd3370",
+      "row": [
+        "Citta Solutions",
+        "Angular Developer",
+        "Remote · India listing",
+        "3–10 years",
+        "Build cross-browser Angular features, integrate REST services and support releases. Full-time or contract.",
+        "https://cittasolutions.com/career-details?id=1009",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": true,
+        "reason": "Angular frontend delivery is primary, seven years fits, and JavaScript, REST and optional Jasmine align. The listed degree and cross-browser requirements are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=1060efb0e6bc746d",
+      "row": [
+        "Quadratic Insights Pvt. Ltd.",
+        "Angular Developer",
+        "India",
+        "Unspecified",
+        "Build Angular interfaces and make frontend architecture decisions.",
+        "https://in.indeed.com/viewjob?jk=1060efb0e6bc746d",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular and UI ownership are explicit. JavaScript aligns, but the listing gives no senior level or experience range and insufficient corroborating requirements."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-pune-3-to-8-years-041226923615",
+      "row": [
+        "Accenture",
+        "Custom Software Engineer – Angular and AEM",
+        "Hinjewadi, Pune · hybrid",
+        "3–8 years listed, 5 minimum in JD",
+        "Build Angular web applications with CMS integrations. Three office days per week, 2–10:30 pm.",
+        "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-pune-3-to-8-years-041226923615",
+        "Naukri"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular UI delivery, the experience range, TypeScript and JavaScript align. Two years of CMS work including Adobe Experience Manager is a core requirement with insufficient evidence."
+      }
+    },
+    {
+      "category": "job",
       "source": "Naukri",
       "sourceUrl": "https://www.naukri.com/job-listings-mobile-application-developer-ionic-java-kotlin-angular-pwc-acceleration-center-india-hyderabad-bengaluru-5-to-10-years-300926008197",
       "row": [
@@ -1569,18 +1626,18 @@
   "portalSync": {
     "Indeed India": {
       "status": "partial",
-      "added": 9,
-      "checkedAt": "2026-12-06T09:03:40.820+05:30"
+      "added": 2,
+      "checkedAt": "2026-12-07T08:58:52.215+05:30"
     },
     "Naukri": {
       "status": "partial",
-      "added": 6,
-      "checkedAt": "2026-12-06T09:03:40.820+05:30"
+      "added": 1,
+      "checkedAt": "2026-12-07T08:58:52.215+05:30"
     }
   },
   "sync": {
     "state": "failed",
-    "at": "2026-12-06T09:03:40.820+05:30",
+    "at": "2026-12-07T08:58:52.215+05:30",
     "added": 0,
     "reason": "WhatsApp sign-in required"
   }
