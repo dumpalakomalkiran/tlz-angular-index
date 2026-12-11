@@ -3,6 +3,139 @@
   "entries": [
     {
       "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-angular-developer-kanand-corporation-hyderabad-5-to-10-years-071226002200",
+      "row": [
+        "Kanand Corporation",
+        "Angular Developer",
+        "Hyderabad",
+        "5–10 years",
+        "Build Angular dashboards with Apache ECharts and integrate existing Spring REST endpoints. Listed pay ₹15–25 lakh per year.",
+        "https://www.naukri.com/job-listings-angular-developer-kanand-corporation-hyderabad-5-to-10-years-071226002200",
+        "Naukri"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": true,
+        "reason": "Angular UI ownership, the experience range, TypeScript, JavaScript and REST integration align. Prior ECharts experience and the listed degree are unverified. Streaming and data-platform experience are preferred."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-angular-developer-infosys-hyderabad-chennai-bengaluru-3-to-8-years-120925026363",
+      "row": [
+        "Infosys",
+        "Angular Developer – Angular and Node.js",
+        "Hyderabad, Chennai or Bengaluru · hybrid",
+        "3–8 years",
+        "Guide delivery, review designs and address client issues across an Angular and Node.js stack.",
+        "https://www.naukri.com/job-listings-angular-developer-infosys-hyderabad-chennai-bengaluru-3-to-8-years-120925026363",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular, the experience range, JavaScript and technical leadership align. The description emphasizes delivery oversight and does not establish primary frontend implementation."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-cognizant-hiring-java-full-stack-developer-angular-ai-cognizant-hyderabad-chennai-bengaluru-6-to-10-years-230926006249",
+      "row": [
+        "Cognizant",
+        "Java Full Stack Developer – Angular and AI",
+        "Hyderabad, Chennai or Bengaluru · hybrid",
+        "6–10 years listed, over 6 in JD",
+        "Develop Java and Spring Batch services on AWS, using Aurora or PostgreSQL.",
+        "https://www.naukri.com/job-listings-cognizant-hiring-java-full-stack-developer-angular-ai-cognizant-hyderabad-chennai-bengaluru-6-to-10-years-230926006249",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular appears in the role title, seven years fits, and REST and PostgreSQL align. Primary duties require Java and Spring Batch expertise."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-angular-developer-with-kafka-infosys-infosys-hyderabad-chennai-bengaluru-3-to-5-years-301126036928",
+      "row": [
+        "Infosys",
+        "Angular Developer with Kafka",
+        "Hyderabad, Chennai or Bengaluru · hybrid",
+        "3–5 years",
+        "Build reusable UI components with RxJS and REST APIs. Kafka appears in the title only. The posting lists 150 openings.",
+        "https://www.naukri.com/job-listings-angular-developer-with-kafka-infosys-infosys-hyderabad-chennai-bengaluru-3-to-5-years-301126036928",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular frontend delivery, TypeScript, RxJS and REST align. The stated band excludes seven years."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=6a255a129f615a6f",
+      "row": [
+        "UST",
+        "Lead II – Senior Angular Developer (V-21)",
+        "Hyderabad",
+        "8–16 years reported on matching listing",
+        "Build and upgrade Angular UI libraries and test components across unit, integration and end-to-end suites.",
+        "https://in.indeed.com/viewjob?jk=6a255a129f615a6f",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular frontend, TypeScript, RxJS and Jasmine align. Indeed omits years and a matching listing gives an eight-year minimum, so seven-year eligibility is unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=1b5910c54086e49e",
+      "row": [
+        "JPMorganChase",
+        "Software Engineer III – AWS, Java, Angular/React and Camunda",
+        "Hyderabad",
+        "8+ years in Java, 3+ in microservices, Kafka and Camunda",
+        "Build and operate Java services and workflow automation with UI framework experience.",
+        "https://in.indeed.com/viewjob?jk=1b5910c54086e49e",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "The title accepts Angular and the description lists JavaScript and REST. Backend and workflow ownership are primary, and the Java experience minimum exceeds seven years."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=7b8bae63e778fbf7",
+      "row": [
+        "HCLTech",
+        "Senior Full-Stack JavaScript Developer – Node.js, Angular and React.js",
+        "Hyderabad",
+        "Senior · years unspecified",
+        "Build UI components and microservices, mentor engineers and handle production incidents.",
+        "https://in.indeed.com/viewjob?jk=7b8bae63e778fbf7",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular, UI responsibilities, senior level, TypeScript and REST align. Required React delivery and production Node.js service ownership lack sufficient evidence."
+      }
+    },
+    {
+      "category": "job",
       "source": "Indeed India",
       "sourceUrl": "https://in.indeed.com/viewjob?jk=c3d59d9d29dd3370",
       "row": [
@@ -1626,19 +1759,19 @@
   "portalSync": {
     "Indeed India": {
       "status": "partial",
-      "added": 2,
-      "checkedAt": "2026-12-07T08:58:52.215+05:30"
+      "added": 3,
+      "checkedAt": "2026-12-11T08:58:42.645+05:30"
     },
     "Naukri": {
       "status": "partial",
-      "added": 1,
-      "checkedAt": "2026-12-07T08:58:52.215+05:30"
+      "added": 4,
+      "checkedAt": "2026-12-11T08:58:42.645+05:30"
     }
   },
   "sync": {
     "state": "failed",
-    "at": "2026-12-07T08:58:52.215+05:30",
     "added": 0,
+    "at": "2026-12-11T08:58:42.645+05:30",
     "reason": "WhatsApp sign-in required"
   }
 }
