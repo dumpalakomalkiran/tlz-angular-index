@@ -4,6 +4,253 @@
     {
       "category": "job",
       "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-angular-developer-jarus-technologies-hyderabad-7-to-12-years-111226027015",
+      "row": [
+        "Jarus Technologies",
+        "Tech Lead / Senior Software Engineer – Angular",
+        "Hyderabad",
+        "7–12 years, including 4+ with Angular",
+        "Lead frontend work on an insurance platform. Join within 30 days. .NET knowledge is optional.",
+        "https://www.naukri.com/job-listings-angular-developer-jarus-technologies-hyderabad-7-to-12-years-111226027015",
+        "Naukri"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular UI leadership, seven years, RxJS, TypeScript, REST and Jasmine/Karma align. Required hands-on Angular Material/CDK and four years specifically in Angular are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-hiring-angular-ai-developer-anlage-infotech-bengaluru-4-to-8-years-111226025351",
+      "row": [
+        "Anlage Infotech",
+        "Angular AI Developer",
+        "Bengaluru · hybrid",
+        "4–8 years listed, approximately 5 in JD",
+        "Build financial-services interfaces with conversational AI and analytics.",
+        "https://www.naukri.com/job-listings-hiring-angular-ai-developer-anlage-infotech-bengaluru-4-to-8-years-111226025351",
+        "Naukri"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular UI, the listed range, TypeScript, RxJS, NgRx and Signals align. Practical LLM integration and prompt engineering are core requirements with insufficient evidence."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-angular-developer-aliqan-services-noida-gurugram-delhi-ncr-3-to-6-years-111226039191",
+      "row": [
+        "ALIQAN Technologies",
+        "Angular Developer",
+        "Noida, Gurugram or Delhi NCR",
+        "3–6 years",
+        "Build reactive frontend features using Angular 10+, state management and REST services.",
+        "https://www.naukri.com/job-listings-angular-developer-aliqan-services-noida-gurugram-delhi-ncr-3-to-6-years-111226039191",
+        "Naukri"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular UI, RxJS, TypeScript and REST align. The experience range excludes seven years."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
+      "sourceUrl": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-3-to-5-years-091226916861",
+      "row": [
+        "Accenture",
+        "Custom Software Engineer – Full Stack Enterprise Architect",
+        "Hyderabad",
+        "12–20+ years in JD, 3–5 years in header",
+        "Design enterprise systems across cloud platforms with .NET, Python and AI services.",
+        "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-3-to-5-years-091226916861",
+        "Naukri"
+      ],
+      "match": {
+        "score": 40,
+        "eligible": false,
+        "reason": "Angular is accepted for UI exposure. REST and technical leadership align. The architecture experience floor exceeds seven years and .NET/Python ownership is central."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=358bb26fc40431ee",
+      "row": [
+        "CGI",
+        "UI Developer",
+        "Hyderabad",
+        "3–6 years",
+        "Build reusable Angular components, integrate services and improve accessibility across browsers.",
+        "https://in.indeed.com/viewjob?jk=358bb26fc40431ee",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular UI, TypeScript, JavaScript and REST align. The stated experience band excludes seven years."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=140cf98955a1c8e5",
+      "row": [
+        "HCLTech",
+        "Senior Developer – Drupal",
+        "Hyderabad",
+        "Senior, including 2–3 years of frontend skills",
+        "Build custom Drupal modules and themes and maintain multisite deployments on Acquia.",
+        "https://in.indeed.com/viewjob?jk=140cf98955a1c8e5",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular, senior level, JavaScript and PostgreSQL align. Drupal and PHP engineering are the primary specialty and are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=14002519eeacc941",
+      "row": [
+        "Talentworq",
+        "Front End Developer",
+        "Bengaluru · hybrid, local applicants",
+        "Screening asks about 6 years, overall band unspecified",
+        "Build schema-driven interfaces. Screening requires a computer science engineering degree and at most 15 days remaining on notice.",
+        "https://in.indeed.com/viewjob?jk=14002519eeacc941",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular is accepted for component-based UI and both TypeScript and JavaScript align. Seven-year compatibility and the required track record in schema-driven UI are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=486758b86aff9575",
+      "row": [
+        "Allata",
+        "Senior Software Engineer – .NET Core with Angular or React",
+        "Pune · hybrid",
+        "4–7 years in data solutions",
+        "Develop UI features alongside .NET services and Snowflake data solutions.",
+        "https://in.indeed.com/viewjob?jk=486758b86aff9575",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular UI, the stated band, TypeScript and JavaScript align. .NET engineering and professional Snowflake data modeling are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=7400bd76279b767a",
+      "row": [
+        "Citi",
+        "Senior Frontend Developer",
+        "Chennai · hybrid",
+        "6+ years in financial services",
+        "Build streaming interfaces for AI features and support application design. Requisition 261013540.",
+        "https://jobs.citi.com/job/chennai/senior-frontend-developer/287/104462242912",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular UI, the numerical minimum, JavaScript and state management align. Six years specifically in financial services and streaming UI delivery are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=39f00da5f9776b89",
+      "row": [
+        "NexBex Solutions",
+        "Full Stack Developer – .NET and Angular",
+        "Manjeri, Kerala",
+        "4+ years in commercial full-stack development",
+        "Build Angular interfaces and C# services backed by MySQL.",
+        "https://in.indeed.com/viewjob?jk=39f00da5f9776b89",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular frontend ownership, the experience floor, RxJS and TypeScript align. Commercial full-stack and mandatory C#/.NET specialization are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=42052db4ca174bde",
+      "row": [
+        "Millennium Management",
+        "Senior Software Engineer – Post-Trade Platform",
+        "Bengaluru",
+        "5–8 years given as mid-level guidance",
+        "Build trade-processing services and operations dashboards. Equity derivatives experience is required.",
+        "https://career.mlp.com/careers/job/755959686270",
+        "Employer"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular UI, senior level, TypeScript and mentoring align. Java/Spring ownership and equity derivatives experience are unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=b08b252ca9c009af",
+      "row": [
+        "HCLTech",
+        "Senior Full-Stack Web Developer – Node.js, Angular/React.js",
+        "Chennai",
+        "Senior · years unspecified",
+        "Maintain React and Node.js applications, troubleshoot production issues and mentor developers.",
+        "https://in.indeed.com/viewjob?jk=b08b252ca9c009af",
+        "Indeed India"
+      ],
+      "match": {
+        "score": 80,
+        "eligible": false,
+        "reason": "Angular is listed, UI work is primary, seniority fits, and JavaScript and REST align. Hands-on React and mandatory Java remain unconfirmed."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Indeed India",
+      "sourceUrl": "https://in.indeed.com/viewjob?jk=3a9ccacc30588a0e",
+      "row": [
+        "Citi",
+        "Senior Frontend Developer – Assistant Vice President",
+        "Chennai · hybrid",
+        "9+ years in financial services",
+        "Own frontend enhancements including streaming AI interfaces. Requisition 261012038.",
+        "https://jobs.citi.com/job/chennai/senior-frontend-developer-assistant-vice-president/287/104421071584",
+        "Employer"
+      ],
+      "match": {
+        "score": 60,
+        "eligible": false,
+        "reason": "Angular UI, JavaScript and state management align. Nine years in financial services exceeds the seven-year benchmark."
+      }
+    },
+    {
+      "category": "job",
+      "source": "Naukri",
       "sourceUrl": "https://www.naukri.com/job-listings-angular-developer-kanand-corporation-hyderabad-5-to-10-years-071226002200",
       "row": [
         "Kanand Corporation",
@@ -1759,19 +2006,19 @@
   "portalSync": {
     "Indeed India": {
       "status": "partial",
-      "added": 3,
-      "checkedAt": "2026-12-11T08:58:42.645+05:30"
+      "added": 9,
+      "checkedAt": "2026-12-12T09:02:31.045+05:30"
     },
     "Naukri": {
       "status": "partial",
       "added": 4,
-      "checkedAt": "2026-12-11T08:58:42.645+05:30"
+      "checkedAt": "2026-12-12T09:02:31.045+05:30"
     }
   },
   "sync": {
     "state": "failed",
+    "at": "2026-12-12T09:02:31.045+05:30",
     "added": 0,
-    "at": "2026-12-11T08:58:42.645+05:30",
     "reason": "WhatsApp sign-in required"
   }
 }
